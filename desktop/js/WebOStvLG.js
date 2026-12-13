@@ -149,3 +149,96 @@ if(version_WebOStvLG != '4'){
     }
   })
 }
+
+
+/* ---------------------------------------------------------------------------
+ * Appairage de la TV (code PIN à 8 chiffres)
+ * ------------------------------------------------------------------------- */
+(function () {
+    var ajaxUrl = 'plugins/WebOStvLG/core/ajax/WebOStvLG.ajax.php';
+    var poll = null;
+
+    function eqId() {
+        return $('.eqLogicAttr[data-l1key=id]').value();
+    }
+
+    function call(data, done) {
+        $.ajax({
+            type: 'POST', url: ajaxUrl, data: data, dataType: 'json', global: false,
+            error: function (request, status, error) { handleAjaxError(request, status, error); },
+            success: function (result) {
+                if (result.state != 'ok') {
+                    $('#div_alert').showAlert({message: result.result, level: 'danger'});
+                    return;
+                }
+                done(result.result);
+            }
+        });
+    }
+
+    function badge(text, level) {
+        $('#lgPairBadge').removeClass('label-default label-success label-warning label-danger label-info').addClass('label-' + level).text(text);
+    }
+
+    function render(status) {
+        var active = ['connecting', 'waiting_pin', 'verifying'].indexOf(status.state) !== -1;
+        $('#lgPairPin').toggle(active);
+        if (active) {
+            $('#lgPairMessage').text(status.message || '');
+            badge('{{Appairage en cours...}}', 'info');
+            return;
+        }
+        if (poll) { clearInterval(poll); poll = null; }
+        if (status.state === 'error') {
+            badge('{{Échec}} : ' + (status.message || ''), 'danger');
+        } else if (status.paired) {
+            badge('{{TV appairée}}', 'success');
+        } else {
+            badge('{{Non appairée}}', 'warning');
+        }
+    }
+
+    function refresh(finishIfPaired) {
+        if (!eqId()) { return; }
+        call({action: 'pairStatus', id: eqId()}, function (status) {
+            render(status);
+            if (finishIfPaired && status.state === 'paired') {
+                call({action: 'pairFinish', id: eqId()}, function () {
+                    $('#div_alert').showAlert({message: '{{TV appairée. Rechargement de la page...}}', level: 'success'});
+                    setTimeout(function () { window.location.reload(); }, 1500);
+                });
+            }
+        });
+    }
+
+    $(document).on('click', '#bt_lgPairStart', function () {
+        if (!eqId()) {
+            $('#div_alert').showAlert({message: '{{Enregistrez d\'abord l\'équipement (avec l\'adresse IP de la TV).}}', level: 'warning'});
+            return;
+        }
+        $('#in_lgPin').val('');
+        call({action: 'pairStart', id: eqId()}, function (status) {
+            render(status);
+            if (poll) { clearInterval(poll); }
+            poll = setInterval(function () { refresh(true); }, 2000);
+        });
+    });
+
+    $(document).on('click', '#bt_lgPairPin', function () {
+        var pin = $.trim($('#in_lgPin').val());
+        if (!/^\d{8}$/.test(pin)) {
+            $('#div_alert').showAlert({message: '{{Le code comporte exactement 8 chiffres.}}', level: 'warning'});
+            return;
+        }
+        call({action: 'pairPin', id: eqId(), pin: pin}, function () {
+            $('#lgPairMessage').text('{{Code envoyé, vérification...}}');
+            $('#in_lgPin').val('');
+        });
+    });
+
+    /* Affiche l'état d'appairage à l'ouverture d'un équipement */
+    $(document).on('click', '.eqLogicDisplayCard', function () {
+        setTimeout(function () { refresh(false); }, 600);
+    });
+    $(function () { setTimeout(function () { refresh(false); }, 600); });
+})();
