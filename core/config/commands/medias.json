@@ -6,7 +6,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton pause",
-                "request": "--name \"LG webOS TV\" --ssl sendButton pause",
+                "request": "--name \"TV_LG\"  sendButton pause",
                 "parameters": "Pause",
                 "dashicon": "<i class='fas fa-pause'><\/i>",
                 "description": "Pause",
@@ -21,7 +21,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton play",
-                "request": "--name \"LG webOS TV\" --ssl sendButton play",
+                "request": "--name \"TV_LG\"  sendButton play",
                 "parameters": "Lecture",
                 "dashicon": "<i class='fas fa-play'><\/i>",
                 "description": "Lecture",
@@ -36,7 +36,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton stop",
-                "request": "--name \"LG webOS TV\" --ssl sendButton stop",
+                "request": "--name \"TV_LG\"  sendButton stop",
                 "parameters": "Stop",
                 "dashicon": "<i class='fas fa-stop'><\/i>",
                 "description": "Stop",
@@ -51,7 +51,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton rewind",
-                "request": "--name \"LG webOS TV\" --ssl sendButton rewind",
+                "request": "--name \"TV_LG\"  sendButton rewind",
                 "parameters": "Rembobiner",
                 "dashicon": "<i class='fas fa-backward'><\/i>",
                 "description": "Rembobiner",
@@ -66,7 +66,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton fast_forward",
-                "request": "--name \"LG webOS TV\" --ssl sendButton fast_forward",
+                "request": "--name \"TV_LG\"  sendButton fast_forward",
                 "parameters": "Avance rapide",
                 "dashicon": "<i class='fas fa-forward'><\/i>",
                 "description": "Avance rapide",
