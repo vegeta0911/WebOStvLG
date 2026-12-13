@@ -7,7 +7,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " off",
-                "request": "--name \"LG webOS TV\" --ssl off",
+                "request": "--name \"TV_LG\"  off",
                 "parameters": "Arreter la TV",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i style='color: red;' class='icon kiko-digital-tv fa-lg'><\/i>",
@@ -24,7 +24,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " on",
-                "request": "20:17:42:56:38:d2",
+                "request": "--name \"TV_LG\" --ssl on",
                 "parameters": "Allumer la TV",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i style='color: green;' class='icon kiko-digital-tv fa-lg'><\/i>",
@@ -41,7 +41,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " inputChannelUp",
-                "request": "--name \"LG webOS TV\" --ssl inputChannelUp",
+                "request": "--name \"TV_LG\"  inputChannelUp",
                 "parameters": "Channel up",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i class='fas fa-plus fa-lg'><\/i>",
@@ -58,7 +58,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " inputChannelDown",
-                "request": "--name \"LG webOS TV\" --ssl inputChannelDown",
+                "request": "--name \"TV_LG\"  inputChannelDown",
                 "parameters": "Channel down",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i class='fas fa-minus fa-lg'><\/i>",
@@ -75,7 +75,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " mute 1",
-                "request": "--name \"LG webOS TV\" --ssl mute 1",
+                "request": "--name \"TV_LG\"  mute 1",
                 "parameters": "Couper le son",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i style='color:orange;' class='icon fas fa-volume-mute fa-lg'><\/i>",
@@ -92,7 +92,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " volumeUp",
-                "request": "--name \"LG webOS TV\" --ssl volumeUp",
+                "request": "--name \"TV_LG\"  volumeUp",
                 "parameters": "Augmenter le Volume",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i style='color:orange;' class='icon fas fa-volume-up fa-lg'><\/i>",
@@ -109,7 +109,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " volumeDown",
-                "request": "--name \"LG webOS TV\" --ssl volumeDown",
+                "request": "--name \"TV_LG\"  volumeDown",
                 "parameters": "Baisser le Volume",
                 "link": "location.href='#eqLink#';",
                 "dashicon": "<i style='color:orange;' class='icon fas fa-volume-down fa-lg'><\/i>",
@@ -126,7 +126,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " input3DOn",
-                "request": "--name \"LG webOS TV\" --ssl input3DOn",
+                "request": "--name \"TV_LG\"  input3DOn",
                 "parameters": "Activer la 3D",
                 "link": "location.href='#eqLink#';",
                 "description": "Activer la 3D",
@@ -137,16 +137,16 @@
             "subtype": "other"
         },
         {
-            "name": "d\u00e9sactiver la 3D",
+            "name": "désactiver la 3D",
             "icon": "icon fas fa-vr-cardboard fa-lg",
             "color": "red",
             "configuration": {
                 "modif": "--name ",
                 "modif1": " input3DOff",
-                "request": "--name \"LG webOS TV\" --ssl input3DOff",
-                "parameters": "d\u00e9sactiver la 3D",
+                "request": "--name \"TV_LG\"  input3DOff",
+                "parameters": "désactiver la 3D",
                 "link": "location.href='#eqLink#';",
-                "description": "d\u00e9sactiver la 3D",
+                "description": "désactiver la 3D",
                 "dashicon": "3D off",
                 "group": "base"
             },
@@ -160,7 +160,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " notification #message#",
-                "request": "--name \"LG webOS TV\" --ssl notification #message#",
+                "request": "--name \"TV_LG\"  notification #message#",
                 "parameters": "Envoyer un message sur la TV",
                 "link": "modal_notif(this);",
                 "description": "Envoyer un message sur la TV",
@@ -179,7 +179,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " createAlert #message# OK",
-                "request": "--name \"TV_LG\" --ssl createAlert #message# OK",
+                "request": "--name \"TV_LG\"  createAlert #message# OK",
                 "parameters": "Envoyer un message sur la TV",
                 "link": "modal_notif(this);",
                 "description": "Envoyer un message d'alert sur la TV",
@@ -198,7 +198,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " openBrowserAt #message#",
-                "request": "--name \"TV_LG\" --ssl openBrowserAt #message#",
+                "request": "--name \"TV_LG\"  openBrowserAt #message#",
                 "parameters": "Mettre un lien web sur la TV",
                 "description": "Mettre un lien web sur la TV",
                 "link": "modal_url_tv(this);",
@@ -211,14 +211,14 @@
             "subtype": "message"
         },
         {
-            "name": "R\u00e9gler le volume",
+            "name": "Régler le volume",
             "configuration": {
                 "modif": "--name ",
                 "modif1": " setVolume #slider#",
-                "request": "--name \"LG webOS TV\" --ssl setVolume #slider#",
-                "parameters": "R\u00e9gler le volume",
+                "request": "--name \"TV_LG\"  setVolume #slider#",
+                "parameters": "Régler le volume",
                 "dashicon": "",
-                "description": "R\u00e9gler le volume",
+                "description": "Régler le volume",
                 "group": "base"
             },
             "type": "action",
@@ -238,4 +238,3 @@
         }
     ]
 }
-
