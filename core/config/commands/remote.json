@@ -5,7 +5,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " volumeDown",
-                "request": "--name \"TV_LG\" --ssl volumeDown",
+                "request": "--name \"TV_LG\"  volumeDown",
                 "parameters": "connect_input home",
                 "dashicon": "<i class='icon fas fa-angle-down'><\/i>",
                 "description": "Volume-",
@@ -19,7 +19,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " volumeUp",
-                "request": "--name \"TV_LG\" --ssl volumeUp",
+                "request": "--name \"TV_LG\"  volumeUp",
                 "parameters": "connect_input home",
                 "dashicon": "<i class='icon fas fa-angle-up'><\/i>",
                 "description": "Volume+",
@@ -33,7 +33,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " inputChannelDown",
-                "request": "--name \"TV_LG\" --ssl inputChannelDown",
+                "request": "--name \"TV_LG\"  inputChannelDown",
                 "parameters": "connect_input home",
                 "dashicon": "<i class='icon fas fa-angle-down'><\/i>",
                 "description": "Channel -",
@@ -47,7 +47,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " inputChannelUp",
-                "request": "--name \"TV_LG\" --ssl inputChannelUp",
+                "request": "--name \"TV_LG\"  inputChannelUp",
                 "parameters": "connect_input home",
                 "dashicon": "<i class='icon fas fa-angle-up'><\/i>",
                 "description": "Channel +",
@@ -61,7 +61,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton home",
-                "request": "--name \"TV_LG\" --ssl sendButton home",
+                "request": "--name \"TV_LG\"  sendButton home",
                 "parameters": "connect_input home",
                 "dashicon": "<i class='fas fa-home'><\/i>",
                 "description": "Accueil",
@@ -75,7 +75,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton enter",
-                "request": "--name \"TV_LG\" --ssl sendButton enter",
+                "request": "--name \"TV_LG\"  sendButton enter",
                 "parameters": "connect_input ok",
                 "dashicon": "<i class='fas fa-sign-in-alt'><\/i>",
                 "description": "Ok",
@@ -89,7 +89,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton up",
-                "request": "--name \"TV_LG\" --ssl sendButton up",
+                "request": "--name \"TV_LG\"  sendButton up",
                 "parameters": "connect_input up",
                 "dashicon": "<i class='fas fa-arrow-up'><\/i>",
                 "description": "connect_input up",
@@ -103,7 +103,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton down",
-                "request": "--name \"TV_LG\" --ssl sendButton down",
+                "request": "--name \"TV_LG\"  sendButton down",
                 "parameters": "connect_input down",
                 "dashicon": "<i class='fas  fa-arrow-down'><\/i>",
                 "description": "Down",
@@ -117,7 +117,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton left",
-                "request": "--name \"TV_LG\" --ssl sendButton left",
+                "request": "--name \"TV_LG\"  sendButton left",
                 "parameters": "connect_input left",
                 "dashicon": "<i class='fas fa-arrow-left'><\/i>",
                 "description": "Left",
@@ -131,7 +131,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton right",
-                "request": "--name \"TV_LG\" --ssl sendButton right",
+                "request": "--name \"TV_LG\"  sendButton right",
                 "parameters": "connect_input right",
                 "dashicon": "<i class='fas  fa-arrow-right'><\/i>",
                 "description": "Right",
@@ -145,7 +145,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton back",
-                "request": "--name \"TV_LG\" --ssl sendButton back",
+                "request": "--name \"TV_LG\"  sendButton back",
                 "parameters": "connect_input back",
                 "dashicon": "<i class='fas fa-undo'><\/i>",
                 "description": "connect_input back",
@@ -159,7 +159,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton blue",
-                "request": "--name \"TV_LG\" --ssl sendButton blue",
+                "request": "--name \"TV_LG\"  sendButton blue",
                 "parameters": "connect_input info",
                 "description": "",
                 "dashicon": "",
@@ -173,7 +173,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton green",
-                "request": "--name \"TV_LG\" --ssl sendButton green",
+                "request": "--name \"TV_LG\"  sendButton green",
                 "parameters": "connect_input dash",
                 "description": "",
                 "dashicon": "",
@@ -187,7 +187,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton yellow",
-                "request": "--name \"TV_LG\" --ssl sendButton yellow",
+                "request": "--name \"TV_LG\"  sendButton yellow",
                 "parameters": "connect_input dash",
                 "description": "",
                 "dashicon": "",
@@ -201,7 +201,7 @@
             "configuration": {
                 "modif": "--name ",
                 "modif1": " sendButton red",
-                "request": "--name \"TV_LG\" --ssl sendButton red",
+                "request": "--name \"TV_LG\"  sendButton red",
                 "parameters": "connect_input dash",
                 "description": "",
                 "dashicon": "",
