@@ -15,6 +15,11 @@ try apt-get clean
 step 10 "Update apt"
 try apt-get update
 
+if [ -d ${BASE_DIR}/venv ]; then
+  step 15 "Suppression du dossier existant: VENV"
+    try rm -rf ${BASE_DIR}/venv
+fi
+
 autoSetupVenv
 
 step 80 "Install the required python packages"
