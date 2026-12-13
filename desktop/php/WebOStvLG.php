@@ -130,12 +130,20 @@ sendVarToJS('version_WebOStvLG', $version_WebOStvLG);
                         <input type="text" class="eqLogicAttr form-control" data-l1key="configuration" data-l2key="addr" placeholder="{{Adresse IP}}"/>
                     </div>
                 </div>
-                <div class="form-group">
-                    <label class="col-sm-3 control-label">{{Clé d'appairage Recue}}</label>
-                    <div class="col-sm-4">
-                        <input type="text" class="eqLogicAttr form-control" data-l1key="configuration" data-l2key="key" placeholder="{{Clé d'appairage Recue, Laissez vide pour (ré)associer}}"/>
+                <div class="form-group" id="lgPairing">
+                    <label class="col-sm-3 control-label">{{Appairage}}</label>
+                    <div class="col-sm-9">
+                        <span id="lgPairBadge" class="label label-default" style="font-size:12px;">{{Enregistrez l'équipement puis cliquez sur Appairer}}</span>
+                        <a class="btn btn-primary btn-sm" id="bt_lgPairStart" style="margin-left:10px;"><i class="fas fa-link"></i> {{Appairer la TV}}</a>
+                        <div id="lgPairPin" style="display:none; margin-top:10px;">
+                            <p id="lgPairMessage" class="help-block"></p>
+                            <div class="input-group" style="max-width:320px;">
+                                <input type="text" id="in_lgPin" class="form-control" maxlength="8" inputmode="numeric" autocomplete="off" placeholder="{{Code à 8 chiffres affiché sur la TV}}"/>
+                                <span class="input-group-btn"><a class="btn btn-success" id="bt_lgPairPin"><i class="fas fa-check"></i> {{Valider}}</a></span>
+                            </div>
+                        </div>
+                        <p class="help-block">{{Allumez la TV, cliquez sur « Appairer la TV » : la TV affiche un code à 8 chiffres (ou une demande à accepter avec la télécommande). Saisissez le code ici. À refaire si la TV a été réinitialisée ou après une mise à jour qui efface l'appairage.}}</p>
                     </div>
-                    {{Laissez vide ou Supprimez la clé pour (re)faire l'association avec la TV.}}
                 </div>
 
                 <div class="form-group">
